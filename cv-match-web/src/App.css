@@ -1,0 +1,45 @@
+:root {
+  --bg: #0b1220;
+  --panel: rgba(20, 30, 60, 0.75);
+  --border: rgba(255,255,255,0.08);
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --blue: #3b82f6;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #0f1b34, #050810);
+  color: var(--text);
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.card {
+  background: var(--panel);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+}
+
+button {
+  background: var(--blue);
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+input, textarea, select {
+  width: 100%;
+  background: #0f172a;
+  color: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px;
+}
